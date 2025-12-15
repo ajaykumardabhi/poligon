@@ -1,0 +1,12 @@
+
+[project]
+name = "floorplan-locator"
+version = "1.0.0"
+description = "Production-ready floorplan click-to-room locator"
+requires-python = ">=3.10"
+dependencies = [
+  "shapely>=2.0.0",
+  "fastapi>=0.110.0",
+  "uvicorn>=0.23.0",
+  "pydantic>=2.0.0"
+]
